@@ -1,0 +1,6 @@
+GitPython
+radon
+pytest
+pytest-cov
+pylint
+black
